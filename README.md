@@ -1,5 +1,7 @@
 # Exact Recurrences and Structural Barriers for Counting Labeled Graphs with Vertex Cover ≤ k
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25120747.svg)](https://doi.org/10.5281/zenodo.25120747)
+
 **Author:** Yuanhongde Wang (ORCID: [0009-0002-0915-1481](https://orcid.org/0009-0002-0915-1481))
 
 Formalized algorithmic bounds, exact recurrences, and structural/LP barriers for the open problem posed by Daniel Lokshtanov at **Dagstuhl Seminar 25041** (*Solving Problems on Graphs: From Structure to Algorithms*, Section 4.4, *Dagstuhl Reports*, Vol. 15, Issue 1, p. 105, 2025; DOI `10.4230/DagRep.15.1.105`): computing the number $f(n, k)$ of labeled $n$-vertex simple graphs with vertex cover size at most $k$ in $2^{o(n^2)}$ time uniformly over all $k \le n$.
