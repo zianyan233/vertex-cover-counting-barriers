@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization or counting recurrences, please cite it as below."
+title: "Exact Recurrences and Structural Barriers for Counting Labeled Graphs with Vertex Cover at Most k"
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/zianyan233/vertex-cover-counting-barriers"
